@@ -1,0 +1,9 @@
+name: spark-web-api
+version: '${version}'
+main: com.jennienguyn.sparkapi.SparkAPI
+api-version: '1.21.5'
+dependencies:
+  server:
+    spark:
+      required: true
+      load: BEFORE
